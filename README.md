@@ -305,6 +305,19 @@ El idioma se detecta automáticamente según la configuración del juego.
 
 ---
 
+## ❤️ Apoya este proyecto
+
+Soy un desarrollador ciego de Brasil. Hago estos mods de accesibilidad para que los jugadores ciegos podamos disfrutar de juegos que no fueron pensados para nosotros. Cada mod lleva muchas horas de ingeniería inversa, pruebas y arreglos después de cada actualización del juego.
+
+Si este mod te resulta útil, puedes apoyar mi trabajo con una donación única en Ko-fi. No es una suscripción ni una obligación: cualquier cantidad me ayuda a mantener los mods al día y a crear otros nuevos.
+
+**[Apóyame en Ko-fi](https://ko-fi.com/alibueno)**
+
+- **English:** if this mod is useful to you, you can support my work with a one-time tip on [Ko-fi](https://ko-fi.com/alibueno), no subscription needed.
+- **Português:** se este mod é útil para você, pode me apoiar com uma doação única no [Ko-fi](https://ko-fi.com/alibueno), sem assinatura.
+
+---
+
 ## 🔄 Historial de Versiones
 
 ### Versión Actual (2025)
